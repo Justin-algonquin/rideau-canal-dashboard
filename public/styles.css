@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf3f8;
+    color: #17334c;
+}
+
+header {
+    background: #123951;
+    color: white;
+    padding: 25px 5%;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 34px;
+}
+
+main {
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+}
+
+.summary, article {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.summary {
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.safe {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.caution {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.unsafe {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.unknown {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.metric {
+    background: #f0f5fa;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.metric small {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.metric strong {
+    font-size: 22px;
+}
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+canvas {
+    max-height: 260px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+#error {
+    color: #991b1b;
+}

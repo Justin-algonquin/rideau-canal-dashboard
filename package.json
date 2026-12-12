@@ -1,0 +1,27 @@
+{
+  "name": "rideau-canal-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Justin-algonquin/rideau-canal-dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Justin-algonquin/rideau-canal-dashboard/issues"
+  },
+  "homepage": "https://github.com/Justin-algonquin/rideau-canal-dashboard#readme",
+  "dependencies": {
+    "@azure/cosmos": "^4.10.3",
+    "@azure/identity": "^4.14.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

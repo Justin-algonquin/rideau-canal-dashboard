@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rideau Canal Monitoring</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <p>CST8916 | Real-Time Monitoring</p>
+        <h1>Rideau Canal Skateway</h1>
+        <p>Ice Conditions Monitoring Dashboard</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <h2>Overall Safety Status</h2>
+            <span id="overall" role="status">Loading...</span>
+            <p id="updated"></p>
+            <p>Automatic refresh every 30 seconds</p>
+        </section>
+
+        <section id="cards" class="cards"></section>
+
+        <section class="charts">
+            <article>
+                <h2>Ice Thickness - Last Hour</h2>
+                <canvas id="iceChart"></canvas>
+            </article>
+            <article>
+                <h2>Surface Temperature - Last Hour</h2>
+                <canvas id="tempChart"></canvas>
+            </article>
+        </section>
+
+        <p id="error" role="alert"></p>
+    </main>
+
+    <footer>
+        Simulated educational data - Not official skating advice.
+        <br>
+        Algonquin College | Justin Aroga
+    </footer>
+</body>
+</html>
